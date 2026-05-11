@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Tobi Kang portfolio - frontend engineering, product interfaces, and interaction design."
+    />
+    <meta name="theme-color" content="#071018" />
+    <title>Tobi Kang | Frontend Portfolio</title>
+    <link rel="preconnect" href="https://avatars.githubusercontent.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="aurora" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Tobi Kang home">
+        <span class="brand-mark">TK</span>
+        <span>Tobi Kang</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Frontend Engineer / Interface Builder</p>
+          <h1>Design-grade frontend with production instincts.</h1>
+          <p class="hero-lede">
+            I build polished, fast, and resilient web experiences where
+            interaction details, visual systems, and product constraints all
+            line up.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="mailto:air71818@gmail.com">
+              <span>Contact me</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" />
+              </svg>
+            </a>
+            <a class="button ghost" href="#work">View work</a>
+          </div>
+        </div>
+
+        <div class="profile-stage" aria-label="Tobi Kang profile card">
+          <div class="orbital-ring ring-one"></div>
+          <div class="orbital-ring ring-two"></div>
+          <article class="profile-card tilt-card">
+            <img
+              src="https://avatars.githubusercontent.com/u/30951473?v=4"
+              alt="Tobi Kang GitHub avatar"
+              width="280"
+              height="280"
+            />
+            <div class="profile-meta">
+              <p>Available for frontend collaboration</p>
+              <strong>Tobi Kang</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Portfolio highlights">
+        <div>
+          <strong>UI Systems</strong>
+          <span>Reusable, clear, scalable</span>
+        </div>
+        <div>
+          <strong>Motion</strong>
+          <span>Responsive, subtle, intentional</span>
+        </div>
+        <div>
+          <strong>Delivery</strong>
+          <span>Static deploys, sharp QA</span>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Direction</p>
+          <h2>Interfaces that feel engineered and designed.</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="card-visual visual-analytics"></div>
+            <div class="card-body">
+              <span class="tag">Dashboard</span>
+              <h3>Operational command surfaces</h3>
+              <p>
+                Dense data layouts with hierarchy, scanning rhythm, and
+                interaction states tuned for repeated daily use.
+              </p>
+            </div>
+          </article>
+
+          <article class="work-card featured">
+            <div class="card-visual visual-commerce"></div>
+            <div class="card-body">
+              <span class="tag">Product UI</span>
+              <h3>Premium launch experiences</h3>
+              <p>
+                Full-bleed visual systems, responsive type, and precise motion
+                that make a first impression without slowing the user down.
+              </p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="card-visual visual-tooling"></div>
+            <div class="card-body">
+              <span class="tag">Frontend Architecture</span>
+              <h3>Component systems with taste</h3>
+              <p>
+                Design tokens, reusable primitives, and clean interaction
+                contracts that keep product teams moving.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="stack">
+        <div class="section-heading">
+          <p class="eyebrow">Stack & Focus</p>
+          <h2>Built for modern frontend work.</h2>
+        </div>
+
+        <div class="stack-panel">
+          <span>React</span>
+          <span>TypeScript</span>
+          <span>Vite</span>
+          <span>CSS Architecture</span>
+          <span>Design Systems</span>
+          <span>Animation</span>
+          <span>Accessibility</span>
+          <span>Performance</span>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something sharp.</h2>
+        </div>
+        <a class="contact-link" href="mailto:air71818@gmail.com">
+          air71818@gmail.com
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M9 7h8v8" />
+          </svg>
+        </a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
