@@ -372,6 +372,7 @@ svg {
 }
 
 .work-card {
+  display: block;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -455,6 +456,38 @@ svg {
   background: linear-gradient(90deg, var(--aqua), var(--gold));
 }
 
+.visual-system {
+  background:
+    linear-gradient(135deg, rgba(73, 231, 214, 0.24), transparent),
+    radial-gradient(circle at 76% 24%, rgba(255, 122, 102, 0.42), transparent 0 46px, transparent 47px),
+    #111b22;
+}
+
+.visual-system::before {
+  inset: 24px;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, var(--aqua) 0 26%, transparent 26% 32%, var(--gold) 32% 58%, transparent 58% 64%, var(--coral) 64%),
+    linear-gradient(rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04));
+  background-size:
+    100% 42px,
+    100% 100%;
+  background-repeat: no-repeat;
+  box-shadow:
+    0 58px 0 rgba(255, 255, 255, 0.08),
+    0 116px 0 rgba(255, 255, 255, 0.08);
+}
+
+.visual-system::after {
+  right: 34px;
+  bottom: 34px;
+  width: 108px;
+  height: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  background: rgba(7, 16, 24, 0.72);
+}
+
 .visual-tooling {
   background:
     linear-gradient(135deg, rgba(255, 122, 102, 0.24), transparent),
@@ -467,6 +500,36 @@ svg {
   background:
     linear-gradient(90deg, rgba(73, 231, 214, 0.6), transparent 38%),
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.15) 0 1px, transparent 1px 18px);
+}
+
+.visual-ai {
+  background:
+    radial-gradient(circle at 24% 24%, rgba(73, 231, 214, 0.42), transparent 0 58px, transparent 59px),
+    linear-gradient(135deg, #0e2425, #111821 52%, #2a1719);
+}
+
+.visual-ai::before {
+  inset: 30px 28px 72px;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(73, 231, 214, 0.42), transparent 58%),
+    rgba(255, 255, 255, 0.1);
+  box-shadow:
+    42px 70px 0 -14px rgba(255, 255, 255, 0.18),
+    0 126px 0 -18px rgba(255, 209, 102, 0.72);
+}
+
+.visual-ai::after {
+  right: 28px;
+  top: 34px;
+  width: 82px;
+  height: 122px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+  background:
+    linear-gradient(var(--aqua), var(--aqua)) 16px 18px / 48px 5px no-repeat,
+    linear-gradient(rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.22)) 16px 42px / 36px 5px no-repeat,
+    rgba(7, 16, 24, 0.64);
 }
 
 .card-body {
@@ -482,6 +545,32 @@ svg {
   color: var(--aqua);
   font-size: 12px;
   font-weight: 750;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 16px;
+}
+
+.project-meta span {
+  padding: 7px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  color: #dce6e8;
+  font-size: 12px;
+  font-weight: 720;
+}
+
+.project-link {
+  display: inline-flex;
+  max-width: 100%;
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 760;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
 }
 
 .split {
